@@ -1,0 +1,4 @@
+{
+  "payload": "{\"product\":\"GJ-ADao/shinobu-branch\",\"version\":\"0.3.0\",\"sha256\":\"a605260b3c01c74c51821040972e8fc8a58b6b302f699df07700cb69125b25e2\",\"notes\":\"版本徽标可检查新版。自动检查可关闭，只有确认后才下载、验签和替换。保留上版用于离线回退，并提供纯离线版。\"}",
+  "signature": "hrJM+wKAEy3aqo0EZo3R9Y7OUEVzCQpdls/2AdbrtnlIF8XNAYdLCS0JiVi8r5LZQd3XSGLsXgr5Syt7w5cJp0yjjSzDvr/uP4Bukv3hSvU4+z7RPBwTKRPmVMdqYsrq0KMEq+3bSlnNuQtnrQetFKf0RfxEjilYBLhGdDFz+73zIMNEEf3D6nLSJSxktJ5BhW/x0mxJjLqp0/7uxpVT7jXv8/cEVewCH1FH+7/VTuQamlklXJXSD2U0R4bn0gF1angQy8bJZpetsWeGUCVjTTwcqAIvLx9Tv9131l5CGcedsGdcT42RP+phdBtPSjYbPLxYRMEISSc0ILhVCbO716ZndJ2lHhHDfNN+GhVUNVGZtL9evCEVKl3Y4rMn603LgnssyVURsKEM1baCDrD4hv99u7E8O/X72fKoxbSGTfEY7yHO0fhyCMbqaiK07STL2FAIBWfogH2o0odxueoThCtPs6lENSgHNis/a7RSaGNiCfsPCSfKc31PxS0AuneY"
+}
