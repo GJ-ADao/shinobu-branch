@@ -4,8 +4,10 @@
 
 ## 选一个版本
 
-- [标准版 JSON](versions/v0.3.2/shinobu.json) · [标准版明文](versions/v0.3.2/shinobu.js)。完整代码保存在酒馆，更新源断网也能使用已安装功能。
-- [纯离线版 JSON](versions/v0.3.2/shinobu-offline.json) · [纯离线版明文](versions/v0.3.2/shinobu-offline.js)。移除了联网更新功能。两版推演均需可用的模型，酒馆和助手自身的联网行为由宿主决定。
+- [小忍分支 v0.3.2.json](downloads/小忍分支%20v0.3.2.json) · 标准版，支持在线检查更新，确认后才会安装。
+- [小忍分支 v0.3.2（无在线更新版）.json](downloads/小忍分支%20v0.3.2（无在线更新版）.json) · 不检查 GitHub 更新，后续需手动换包。
+
+点文件名后，在 GitHub 文件页点右上角的下载按钮（Download raw file）即可保留中文文件名。两版推演和正文都需要连接模型。查看源码可打开[标准版明文](versions/v0.3.2/shinobu.js)或[无在线更新版明文](versions/v0.3.2/shinobu-offline.js)。
 
 从[正式发布页](https://github.com/GJ-ADao/shinobu-branch/releases)保存所选 JSON，打开酒馆助手的脚本库，导入到全局脚本并启用。导入前先核实来源和文件摘要，脚本具有页面访问权限。首次安装、从 v0.2.x 升级或切换版本时，先保存草稿和个人修改，关闭其他酒馆页，停用原实例，只启用一份。助手导入会生成新 ID，自定义按钮和脚本变量不会随新 ID 自动迁移。请保留旧实例或原包。同一浏览器和站点继续使用原本地设置，勿清理站点数据。
 
